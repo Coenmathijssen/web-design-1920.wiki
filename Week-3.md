@@ -58,3 +58,4 @@ Nadat ik mijn app had gedeployed, kwam ik erachter dat de video niet afspeelt op
 - De grootte van de tekst naar aanleiding van hardheid was een fijne toevoeging. Ze snapte het direct en het was niet afleidend. 
 - Het was niet direct duidelijk hoe het in zijn werk ging. Je moet namelijk eerst een knop indrukken op laptop, en dan twee op mobiel. Dit kan ik duidelijker uitleggen en logischere interactie ontwerpen.
 - Ze was heel erg bezig met haar mobiel tijdens de test. Dit leidde teveel af van de rest. Beter ontwerpen dat de mobiel alleen vastgehouden hoeft te worden na het drukken op start.
+- Bij de animaties is het wel fijn om nog even kort in tekst ook uit te beelden wat voor achtergrondgeluid er plaatsvindt, als extra ondersteuning.
